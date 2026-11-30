@@ -1,0 +1,50 @@
+/* Basic page settings */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #222222;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Top banner */
+header {
+  background-color: #1f3a5f;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Main content sits in a centered column */
+main {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Each section looks like a white card */
+section {
+  background-color: white;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+h2 {
+  color: #1f3a5f;
+}
+
+/* Skills shown as a plain list */
+ul {
+  padding-left: 20px;
+}
+
+a {
+  color: #1f6fd1;
+}
+
+footer {
+  text-align: center;
+  color: #666666;
+  padding: 20px;
+}
